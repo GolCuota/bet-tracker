@@ -1,0 +1,32 @@
+{
+    "apuestas": [
+        {
+            "id": "AP-0001",
+            "fecha_registro": "2026-11-27",
+            "deporte": "Futbol",
+            "competicion": "Liga Dimayor",
+            "evento": {
+                "equipo_local": "Millonarios",
+                "equipo_visitante": "America de Cali",
+                "fecha_partido": "2026-11-28"
+            },
+            "apuesta": {
+                "casa_apuestas": "betsson",
+                "coupon_id": "195409363676221440",
+                "mercado": "1X2",
+                "seleccion": "1",
+                "descripcion_seleccion": "Victoria de Millonarios",
+                "cuota": 1.92,
+                "importe_apostado": 5.00,
+                "moneda": "EUR"
+            },
+            "resultado": {
+                "estado": "pendiente",
+                "marcador_final": null,
+                "fecha_liquidacion": null,
+                "retorno_total": null,
+                "beneficio_neto": null
+            }
+        }
+    ]
+}
