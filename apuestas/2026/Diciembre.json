@@ -1,0 +1,32 @@
+{
+  "apuestas": [
+    {
+      "id": "AP-0002",
+      "fecha_registro": "2026-12-02",
+      "deporte": "Futbol",
+      "competicion": "Liga Dimayor",
+      "evento": {
+        "equipo_local": "Atletico Nacional",
+        "equipo_visitante": "Independiente Santa Fe",
+        "fecha_partido": "2026-12-02"
+      },
+      "apuesta": {
+        "casa_apuestas": "betsson",
+        "coupon_id": "195865258104240128",
+        "mercado": "1X2",
+        "seleccion": "X",
+        "descripcion_seleccion": "Empate",
+        "cuota": 4.15,
+        "importe_apostado": 5.00,
+        "moneda": "EUR"
+      },
+      "resultado": {
+        "estado": "pendiente",
+        "marcador_final": null,
+        "fecha_liquidacion": null,
+        "retorno_total": null,
+        "beneficio_neto": null
+      }
+    }
+  ]
+}
