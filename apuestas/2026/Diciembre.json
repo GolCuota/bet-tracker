@@ -27,6 +27,34 @@
         "retorno_total": null,
         "beneficio_neto": null
       }
+    },
+    {
+      "id": "AP-0003",
+      "fecha_registro": "2026-12-09",
+      "deporte": "Futbol",
+      "competicion": "Liga Dimayor",
+      "evento": {
+          "equipo_local": "Independiente Santa Fe",
+          "equipo_visitante": "Independiente Medellín",
+          "fecha_partido": "2026-12-09"
+      },
+      "apuesta": {
+          "casa_apuestas": "betsson",
+          "coupon_id": "196486237672237056",
+          "mercado": "1X2",
+          "seleccion": "1",
+          "descripcion_seleccion": "Victoria de Independiente Santa Fe",
+          "cuota": 2.02,
+          "importe_apostado": 5.00,
+          "moneda": "EUR"
+      },
+      "resultado": {
+          "estado": "pendiente",
+          "marcador_final": null,
+          "fecha_liquidacion": null,
+          "retorno_total": null,
+          "beneficio_neto": null
+      }
     }
   ]
 }
