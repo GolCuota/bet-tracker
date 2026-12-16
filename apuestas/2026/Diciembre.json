@@ -83,6 +83,34 @@
             "retorno_total": null,
             "beneficio_neto": null
         }
+    },
+     {
+        "id": "AP-0005",
+        "fecha_registro": "2026-12-16",
+        "deporte": "Futbol",
+        "competicion": "Liga Dimayor",
+        "evento": {
+            "equipo_local": "Atlético Bucaramanga",
+            "equipo_visitante": "Independiente Santa Fe",
+            "fecha_partido": "2026-12-16"
+        },
+        "apuesta": {
+            "casa_apuestas": "betsson",
+            "coupon_id": "197124823975254016",
+            "mercado": "1X2",
+            "seleccion": "X",
+            "descripcion_seleccion": "Empate",
+            "cuota": 3.20,
+            "importe_apostado": 5.00,
+            "moneda": "EUR"
+        },
+        "resultado": {
+            "estado": "pendiente",
+            "marcador_final": null,
+            "fecha_liquidacion": null,
+            "retorno_total": null,
+            "beneficio_neto": null
+        }
     }
   ]
 }
